@@ -8,7 +8,7 @@
 
 **Abb. 04 Digitalisierungsworkflow:** Eigene, mithilfe von Canva erstellte, Abbildung, die zeigt, wie Texte innerhalb des BAU.SICHT-Projektes digitalisiert werden
 
-**Abb. 05 Schema zum Aufbau der Lehre am Bauhaus:** Abbildung aus Gropius 1923, S. 10
+**Abb. 05 Schema zum Aufbau der Lehre am Bauhaus:** Abbildung aus Gropius, W. (1923). Idee und Aufbau des staatlichen Bauhauses. In K. Nierendorf, L. Moholy-Nagy, H. Bayer und Bauhaus (Hg.), Staatliches Bauhaus, Weimar, 1919-1923 (S. 6–18). Weimar; München: Bauhausverlag, S. 10
 
 **Abb. 06 Darstellung der Zugehörigkeit der Bauhaus-Künstlerinnen:** Eigene Abbildung in Anlehnung an Gropius (1923), die die vier Kategorien von Künstlerinnen darstellt
 
